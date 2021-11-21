@@ -2,3 +2,4 @@
 * [[Befehle]]
 * [[Berechtigungen]]
 * [[Konfiguration]]
+* [[Hintergrundinformationen]]
