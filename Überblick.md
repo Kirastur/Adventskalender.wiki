@@ -13,3 +13,9 @@ Die Zielgruppe sind aktive Spieler die belohnt werden wenn sie jeden Tag auf dei
 * Das Plugin besitzt eine Api zur fernsteuerung durch andere Plugins. 
 * Du kannst den Namen und die Farbe in der der Anzeige geschrieben wird. 
 
+### Erste Schritte
+1. Stelle sicher das heute ein Tag zwischen dem 1. und dem 24. Dezember ist. 
+1. Trete dem Spiel mit einem Acount mit OP Permissions bei.
+1. Gebe als Spieler `/adventskalender` im Chat ein.
+1. Nun kannst du auf das Türchen für den heutigen Tag klicken.
+1. Jetzt hast du die Belohnung in deinem Inventar.
