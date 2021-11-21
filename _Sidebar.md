@@ -4,3 +4,4 @@
 * [[Konfiguration]]
 * [[Hintergrundinformationen]]
 * [[API]]
+* [[Abschließende Bemerkungen]]
