@@ -1,3 +1,4 @@
 * [[Überblick]]
 * [[Befehle]]
 * [[Berechtigungen]]
+* [[Konfiguration]]
