@@ -1,5 +1,5 @@
 ### adventskalender.command
-Es gibt die die Berechtigung den Adventskalender zu öffnen.
+Es gibt dir die Berechtigung, den Adventskalender zu öffnen.
 
 ### adventskalender.reload
-Es gibt die Berechtigung die Konfigurationsdatei neu einlesen zu lassen.
+Es gibt dir die Berechtigung, die Konfigurationsdatei neu einlesen zu lassen.
