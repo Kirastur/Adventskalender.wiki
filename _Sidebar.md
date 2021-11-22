@@ -3,6 +3,7 @@
 * [[Berechtigungen]]
 * [[Konfiguration]]
 > * [[Belohnungen]]
+> * [[GUI]]
 * [[Hintergrundinformationen]]
 * [[API]]
 * [[Abschließende Bemerkungen]]
