@@ -5,6 +5,7 @@
 > * [[Belohnungen]]
 > * [[GUI]]
 > * [[Meldungstexte]]
+> * [[Debug]]
 * [[Hintergrundinformationen]]
 * [[API]]
 * [[Abschließende Bemerkungen]]
