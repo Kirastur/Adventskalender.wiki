@@ -4,7 +4,7 @@
 * [[Konfiguration]]
 > * [[Belohnungen]]
 > * [[GUI]]
-> * [[Texte]]
+> * [[Meldungstexte]]
 * [[Hintergrundinformationen]]
 * [[API]]
 * [[Abschließende Bemerkungen]]
