@@ -1,3 +1,9 @@
+Bevor du die AdventskalenderAPI benutzen kannst, mußt Du zuerst das AdventskalenderAPI-Objekt holen.
+
+    AdventskalenderAPI adventskalenderAPI = AdventskalenderProvider.getAPI();
+
+Dann stehen Dir folgende Funktionen zur Verfügung:
+
 ### openGui
 `public Inventory openGui(Player player)`
 
