@@ -1,20 +1,21 @@
-###  Was tut das Plugin?
+###  Was macht das Plugin?
 
 Das Plugin ist ein konfigurierbarer Adventskalender für Minecraft-Server.
 
 ### Wer ist die Zielgruppe?
-Die Zielgruppe sind aktive Spieler die belohnt werden wenn sie jeden Tag auf deinen Server kommen.
+Die Zielgruppe sind aktive Spieler, die belohnt werden, wenn sie jeden Tag auf deinen Server kommen.
 
 ### Was kann das Plugin?
 * Du kannst pro Tag eine Belohnung hinterlegen.
 * Du kannst jeder Belohnung einen Namen geben.
-* Das Programm merkt sich welche Türchen welcher Spieler geöffnet hat damit keine Türchen doppelt geöffnet werden.
-* Die Gui des Adventskalenders ist anpassbar(Icons für geöffnete und geschlossene Türchen etc.).
-* Das Plugin besitzt eine Api zur fernsteuerung durch andere Plugins. 
-* Du kannst den Namen und die Farbe in der der Anzeige geschrieben wird. 
+* Das Programm merkt sich, welche Türchen welcher Spieler geöffnet hat, damit keine Türchen doppelt geöffnet werden kann.
+* Die Gui des Adventskalenders ist anpassbar (Icons für geöffnete und geschlossene Türchen etc.).
+* Alle für den Spieler sichtbaren Meldungstexte sind anpaßbar.
+* Das Plugin besitzt eine Api zur Fernsteuerung durch andere Plugins. 
+* Zur Diagnose kann statt dem Kaldertag auch ein Datum fest eingestellt werden.
 
 ### Erste Schritte
-1. Stelle sicher das heute ein Tag zwischen dem 1. und dem 24. Dezember ist. 
+1. Stelle sicher, dass heute ein Tag zwischen dem 1. und dem 24. Dezember ist. 
 1. Trete dem Spiel mit einem Acount mit OP Permissions bei.
 1. Gebe als Spieler `/adventskalender` im Chat ein.
 1. Nun kannst du auf das Türchen für den heutigen Tag klicken.
