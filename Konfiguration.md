@@ -1,33 +1,11 @@
-## Aufbau eines Tages 
-Ein Tag hat drei Parameter.
+Die gesamte Konfiguration befindet sich in der config.yml. Sie besteht aus folgenden Komponenten:
 
-### Anzahl
-_Mögliche Werte: Ganze Zahl_
+* rewards: Die Belohungen für die einzelnen Tage
+* icons: Hier kannst Du das Aussehen der GUI festlegen
+* messages: Hier stehen die Texte, die an den Spieler ausgegeben werden können
 
-Legt die Menge der Items die der Spieler bekommt fest. 
+Der Layout-String für das Plazieren der 24 Türchen innerhalb der GUI liegt in den _messages_.
 
-### Material
-_Mögliche Werte: Minecraft-Material_
+Außerdem gibt es noch eine Möglichkeit, um z.B. zum Testen den Adventskalener auf einen festen Tag einzustellen.
 
-Legt den Gegenstand fest den der Spieler bekommt. Die Liste der möglichen Werte findest Du in der [Spigot API](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html).
-
-### Name
-_Mögliche Werte: String_
-
-Du hast die Möglichkeit dem Item einen individuellen Namen zu geben.
-
-## Aufbau des Kalenders
-Der Kalender besteht aus 24 Tagen die einzeln konfiguriert werden können die von `1` bis `24` durchnummeriert sind. Diese findest du unter der Rubrik `rewards`.
-
-### Beispiel
-    rewards:
-       1:
-          Anzahl: 3
-          Material: DIAMOND
-          Name: Hugo
-       2:
-          Anzahl: 1
-          Material: STONE
-          Name: Walter
-
-
+_Bitte wähle in der Liste rechts ein Unterkapitel, um mehr über einen Konfigurationsabschnitt zu erfahren._
