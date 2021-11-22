@@ -1,4 +1,4 @@
-Herzlich Willkommen zur Dokumentation von meinem ersten Minecraft-Plugin.
+Herzlich Willkommen zur Dokumentation von Scientarus erstem Minecraft-Plugin.
 
 Dieses Plugin ist für Spigot und Bukkit Server. 
 
