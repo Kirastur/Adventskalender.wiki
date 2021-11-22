@@ -2,6 +2,7 @@
 * [[Befehle]]
 * [[Berechtigungen]]
 * [[Konfiguration]]
+> * [[Belohnungen]]
 * [[Hintergrundinformationen]]
 * [[API]]
 * [[Abschließende Bemerkungen]]
